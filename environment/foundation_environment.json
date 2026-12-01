@@ -1,0 +1,22 @@
+{
+  "revision_environment": {
+    "python": "3.10.22",
+    "scvi_tools": "1.3.3",
+    "torch": "2.4.1+cu124",
+    "anndata": "0.11.4 with BaseCompressedSparseDataset registered as SparseDataset for compatibility",
+    "pandas": "1.5.3",
+    "numpy": "1.26.4",
+    "jax": "0.4.38",
+    "jaxlib": "0.4.38"
+  },
+  "foundation_environment": {
+    "python": "3.10.22",
+    "torch": "2.3.1+cu121",
+    "torchtext": "0.18.0",
+    "scgpt": "0.2.4",
+    "geneformer_commit": "1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5",
+    "scgpt_checkpoint": "perturblab/scgpt-continual-pretrained/best_model.pt; SHA-256 ad0252a1971e0cd619b7116dbab3177432236c4537225d54280a2aa7e5fe402a",
+    "geneformer_checkpoint": "ctheodoris/Geneformer/Geneformer-V2-104M/model.safetensors; SHA-256 fff5cba29ddd8792991fa77b4872246fbe548a178cebda3775cdc72b67780e7f"
+  },
+  "notes": "Separate CPU/GPU-compatible environments are used to preserve official model execution paths. Checkpoints are not included in the archive; source URLs and hashes are provided."
+}

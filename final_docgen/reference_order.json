@@ -1,0 +1,22 @@
+[
+  "scvi",
+  "scvitools",
+  "gronbech",
+  "higgins",
+  "ganin",
+  "ccrcc",
+  "blca",
+  "hcc",
+  "brca",
+  "nsclc",
+  "gbm",
+  "pdac",
+  "hest",
+  "scanvi",
+  "scpoli",
+  "harmony",
+  "bbknn",
+  "scanorama",
+  "seurat",
+  "scanpy"
+]

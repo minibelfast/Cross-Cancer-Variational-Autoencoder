@@ -1,0 +1,514 @@
+{
+  "status": "pass",
+  "errors": [],
+  "pdf": {
+    "Manuscript_R2_marked.pdf": {
+      "pages": 16,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Manuscript R2 marked",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095611+08'00'",
+        "modDate": "D:20261201095611+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2607,
+        2967,
+        2634,
+        3332,
+        3277,
+        3067,
+        3049,
+        3119,
+        2781,
+        2970,
+        2407,
+        2988,
+        3414,
+        2962,
+        3790,
+        649
+      ]
+    },
+    "Manuscript_R2_clean.pdf": {
+      "pages": 16,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Manuscript R2 clean",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095617+08'00'",
+        "modDate": "D:20261201095617+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2607,
+        2967,
+        2634,
+        3332,
+        3277,
+        3067,
+        3049,
+        3119,
+        2781,
+        2970,
+        2407,
+        2988,
+        3414,
+        2962,
+        3790,
+        649
+      ]
+    },
+    "Response_to_Reviewers_R2.pdf": {
+      "pages": 17,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Response to Reviewers R2",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095636+08'00'",
+        "modDate": "D:20261201095636+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2850,
+        3856,
+        3431,
+        3491,
+        3081,
+        2988,
+        3009,
+        2749,
+        2774,
+        2891,
+        3373,
+        3642,
+        2865,
+        2879,
+        3542,
+        2983,
+        2944
+      ]
+    },
+    "FileS1_Supplementary_Methods.pdf": {
+      "pages": 5,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "FileS1 Supplementary Methods",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095620+08'00'",
+        "modDate": "D:20261201095620+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2547,
+        2814,
+        3147,
+        2610,
+        446
+      ]
+    },
+    "Table1_Method_hyperparameters.pdf": {
+      "pages": 2,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Table1 Method hyperparameters",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261129130227+08'00'",
+        "modDate": "D:20261129130227+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        3997,
+        1521
+      ]
+    },
+    "Table2_Real_five_seed.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Table2 Real five seed",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261129130231+08'00'",
+        "modDate": "D:20261129130231+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2212
+      ]
+    },
+    "Cover_Letter_R2.pdf": {
+      "pages": 2,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Cover Letter R2",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095640+08'00'",
+        "modDate": "D:20261201095640+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2240,
+        625
+      ]
+    },
+    "CRediT_author_statement_R2.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "CRediT author statement R2",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095643+08'00'",
+        "modDate": "D:20261201095643+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        665
+      ]
+    },
+    "Potential_Reviewers_R2.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Potential Reviewers R2",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095646+08'00'",
+        "modDate": "D:20261201095646+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        717
+      ]
+    },
+    "Authorship_Agreement_completed.pdf": {
+      "pages": 7,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Authorship Agreement completed",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095650+08'00'",
+        "modDate": "D:20261201095650+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        1867,
+        375,
+        525,
+        421,
+        253,
+        145,
+        394
+      ]
+    },
+    "Submission_Checklist_R2.pdf": {
+      "pages": 2,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Submission Checklist R2",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095653+08'00'",
+        "modDate": "D:20261201095653+08'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        1279,
+        345
+      ]
+    },
+    "Figure2_simulation_ablation.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "Figure2 simulation ablation",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261128114838+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        928
+      ]
+    },
+    "FigureS7_scib_median_heatmap.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS7 scib median heatmap",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261129195153+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        1153
+      ]
+    },
+    "FigureS9_all_models_spatial.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS9 all models spatial",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261129130027+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        2936
+      ]
+    },
+    "FigureS10_resolution_stability.pdf": {
+      "pages": 1,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS10 resolution stability",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261129213135+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        1510
+      ]
+    },
+    "FigureS11_spatial_domain_maps.pdf": {
+      "pages": 16,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS11 spatial domain maps",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261201095142+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        618,
+        1040,
+        601,
+        1057,
+        584,
+        730,
+        614,
+        810,
+        614,
+        813,
+        619,
+        899,
+        620,
+        1117,
+        620,
+        1090
+      ]
+    },
+    "FigureS8a_UMAP_4Organs_FC2.0.pdf": {
+      "pages": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS8a UMAP 4Organs FC2.0",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261128123235+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        525,
+        541,
+        497
+      ]
+    },
+    "FigureS8b_UMAP_3Organs_FC2.0.pdf": {
+      "pages": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS8b UMAP 3Organs FC2.0",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261128123304+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        525,
+        541,
+        497
+      ]
+    },
+    "FigureS8c_UMAP_3Organs_FC1.5.pdf": {
+      "pages": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS8c UMAP 3Organs FC1.5",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261128123335+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        525,
+        541,
+        497
+      ]
+    },
+    "FigureS8d_UMAP_4Organs_FC1.5.pdf": {
+      "pages": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "FigureS8d UMAP 4Organs FC1.5",
+        "author": "The Authors",
+        "subject": "GPB-D-26-00334 revised manuscript figure or document",
+        "keywords": "CC-VAE; single-cell integration; GPB revision",
+        "creator": "CC-VAE analysis pipeline",
+        "producer": "Microsoft Word / Matplotlib / PyMuPDF",
+        "creationDate": "D:20261128123406+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_characters": [
+        525,
+        541,
+        497
+      ]
+    }
+  },
+  "docx": {
+    "Manuscript_R2_marked.docx": {
+      "paragraphs": 161,
+      "characters": 41699
+    },
+    "Manuscript_R2_clean.docx": {
+      "paragraphs": 161,
+      "characters": 41699
+    },
+    "Response_to_Reviewers_R2.docx": {
+      "paragraphs": 226,
+      "characters": 51988
+    },
+    "FileS1_Supplementary_Methods.docx": {
+      "paragraphs": 38,
+      "characters": 9932
+    },
+    "Table1_Method_hyperparameters.docx": {
+      "paragraphs": 2,
+      "characters": 706
+    },
+    "Table2_Real_five_seed.docx": {
+      "paragraphs": 2,
+      "characters": 606
+    },
+    "Cover_Letter_R2.docx": {
+      "paragraphs": 22,
+      "characters": 2801
+    },
+    "CRediT_author_statement_R2.docx": {
+      "paragraphs": 8,
+      "characters": 651
+    },
+    "Potential_Reviewers_R2.docx": {
+      "paragraphs": 11,
+      "characters": 704
+    },
+    "Authorship_Agreement_completed.docx": {
+      "paragraphs": 47,
+      "characters": 2821
+    },
+    "Submission_Checklist_R2.docx": {
+      "paragraphs": 38,
+      "characters": 1582
+    }
+  }
+}
