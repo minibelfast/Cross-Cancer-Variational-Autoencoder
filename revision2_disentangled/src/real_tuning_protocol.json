@@ -1,0 +1,32 @@
+{
+  "development_cohort": "validation",
+  "split_seed": 0,
+  "final_validation_split_seed": 1,
+  "epochs": 50,
+  "model_seed": 0,
+  "amendment": "Simulation-only light-weight configuration adopted before any HD donor-held-out metrics were evaluated; partial high-weight runs were archived and the selection rule is unchanged.",
+  "trials_per_family": 8,
+  "primary_metric": "mean of ARI and NMI on the development donor-held-out partition",
+  "feasibility": "iLISI >= matched_scvi_trial_0 iLISI - 0.02 and rare_recall >= matched_scvi_trial_0 rare_recall - 0.05 when defined",
+  "tie_breaker": "higher iLISI, then lower shared_sample_probe for HD-CC-VAE",
+  "hd_trials": [
+    {"name": "trial_0", "method": "full", "config": {}},
+    {"name": "trial_1", "method": "full", "config": {"adv_weight": 1, "cross_adv_weight": 1, "cancer_adv_weight": 1, "retention_weight": 5}},
+    {"name": "trial_2", "method": "full", "config": {"adv_weight": 10, "cross_adv_weight": 5, "cancer_adv_weight": 5, "retention_weight": 20}},
+    {"name": "trial_3", "method": "full", "config": {"adv_weight": 5, "cross_adv_weight": 25, "cancer_adv_weight": 5, "retention_weight": 20}},
+    {"name": "trial_4", "method": "full", "config": {"struct_weight": 0.01}},
+    {"name": "trial_5", "method": "full", "config": {"struct_weight": 1.0}},
+    {"name": "trial_6", "method": "full", "config": {"orth_weight": 0.1}},
+    {"name": "trial_7", "method": "full", "config": {"residual_scale": 0.1}}
+  ],
+  "scvi_trials": [
+    {"name": "trial_0", "method": "matched_scvi", "config": {}},
+    {"name": "trial_1", "method": "matched_scvi", "config": {"dropout_rate": 0.0}},
+    {"name": "trial_2", "method": "matched_scvi", "config": {"dropout_rate": 0.2}},
+    {"name": "trial_3", "method": "matched_scvi", "config": {"lr": 0.0005}},
+    {"name": "trial_4", "method": "matched_scvi", "config": {"lr": 0.002}},
+    {"name": "trial_5", "method": "matched_scvi", "config": {"n_hidden": 96}},
+    {"name": "trial_6", "method": "matched_scvi", "config": {"n_hidden": 160}},
+    {"name": "trial_7", "method": "matched_scvi", "config": {"n_layers": 3}}
+  ]
+}

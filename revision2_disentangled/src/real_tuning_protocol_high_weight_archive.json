@@ -1,0 +1,21 @@
+{
+  "development_cohort": "validation",
+  "split_seed": 0,
+  "final_validation_split_seed": 1,
+  "epochs": 50,
+  "model_seed": 0,
+  "trials_per_family": 8,
+  "status": "Archived before donor-held-out HD evaluation; superseded by simulation-only light-weight amendment",
+  "primary_metric": "mean of ARI and NMI on the development donor-held-out partition",
+  "feasibility": "iLISI >= matched_scvi_trial_0 iLISI - 0.02 and rare_recall >= matched_scvi_trial_0 rare_recall - 0.05 when defined",
+  "hd_trials": [
+    {"name": "trial_0", "method": "full", "config": {}},
+    {"name": "trial_1", "method": "full", "config": {"adv_weight": 5, "cross_adv_weight": 25, "cancer_adv_weight": 25, "retention_weight": 100}},
+    {"name": "trial_2", "method": "full", "config": {"adv_weight": 20, "cross_adv_weight": 50, "cancer_adv_weight": 50, "retention_weight": 200}},
+    {"name": "trial_3", "method": "full", "config": {"adv_weight": 10, "cross_adv_weight": 25, "cancer_adv_weight": 50, "retention_weight": 200}},
+    {"name": "trial_4", "method": "full", "config": {"struct_weight": 0.01}},
+    {"name": "trial_5", "method": "full", "config": {"struct_weight": 1.0}},
+    {"name": "trial_6", "method": "full", "config": {"orth_weight": 0.1}},
+    {"name": "trial_7", "method": "full", "config": {"residual_scale": 0.1}}
+  ]
+}
