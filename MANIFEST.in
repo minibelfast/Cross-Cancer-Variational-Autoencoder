@@ -1,0 +1,21 @@
+include README.md
+include CITATION.cff
+include codemeta.json
+include CHANGELOG.md
+include LICENSE_NOTICE.md
+include requirements.txt
+include environment.yml
+recursive-include src *.py *.typed
+recursive-include examples *.py *.md
+recursive-include tests *.py
+recursive-include config *.yaml *.json *.md
+recursive-include docs *.md *.json
+recursive-include analysis *.py
+recursive-include revision1_final/scripts *.py *.R *.sh *.json *.md
+recursive-include revision2_disentangled/src *.py *.R *.sh *.json *.md
+recursive-include revision2_disentangled/original_reference *.py *.md
+recursive-include legacy *.py *.R *.md
+recursive-include final_docgen *.py *.js *.json *.ps1 *.md
+recursive-include models/provenance *.json *.csv *.txt *.md
+recursive-include environment *.json *.txt *.yml *.yaml
+include run_pipeline.py
