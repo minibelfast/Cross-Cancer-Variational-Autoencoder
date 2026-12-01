@@ -1,0 +1,37 @@
+{
+  "scgpt_continual/best_model.pt": {
+    "source": "https://hf-mirror.com/perturblab/scgpt-continual-pretrained/best_model.pt",
+    "bytes": 207861754,
+    "sha256": "ad0252a1971e0cd619b7116dbab3177432236c4537225d54280a2aa7e5fe402a"
+  },
+  "scgpt_continual/args.json": {
+    "source": "https://hf-mirror.com/perturblab/scgpt-continual-pretrained/args.json",
+    "bytes": 1779,
+    "sha256": "c8d091800352569b18c5aef08380f97159cbade015d14e7cf833e69f0c683f98"
+  },
+  "scgpt_continual/vocab.json": {
+    "source": "https://hf-mirror.com/perturblab/scgpt-continual-pretrained/vocab.json",
+    "bytes": 1317639,
+    "sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+  },
+  "geneformer_v2_104m/config.json": {
+    "source": "https://hf-mirror.com/ctheodoris/Geneformer/Geneformer-V2-104M/config.json",
+    "bytes": 590,
+    "sha256": "467d4492f0dd53b4d60afffe20812db484ca1cf9fdbeb6a6e060e93564f70859"
+  },
+  "geneformer_v2_104m/generation_config.json": {
+    "source": "https://hf-mirror.com/ctheodoris/Geneformer/Geneformer-V2-104M/generation_config.json",
+    "bytes": 90,
+    "sha256": "bf1ba320993168b0d6ee5ff170df2108454d239b28eaac5948d30ee6993cccc1"
+  },
+  "geneformer_v2_104m/model.safetensors": {
+    "source": "https://hf-mirror.com/ctheodoris/Geneformer/Geneformer-V2-104M/model.safetensors",
+    "bytes": 417571156,
+    "sha256": "fff5cba29ddd8792991fa77b4872246fbe548a178cebda3775cdc72b67780e7f"
+  },
+  "geneformer_v2_104m/training_args.bin": {
+    "source": "https://hf-mirror.com/ctheodoris/Geneformer/Geneformer-V2-104M/training_args.bin",
+    "bytes": 5496,
+    "sha256": "0d8ddd9e4f35b5fe23a3adaae03aa4480705ca82eed546a488f970adb3752d9d"
+  }
+}
